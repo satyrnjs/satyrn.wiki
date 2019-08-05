@@ -1,5 +1,3 @@
-# Welcome to Satyrn!
-
 Satyrn is a new way to learn JavaScript. Inspired by [Jupyter](https://jupyter.org/), Saturn provides an integrated client for reading instructional material and interactively writing and executing JavaScript. It is ideal for exploring how Node.js modules work by reading how to, then writing actual code, executing it, and observing the results.
 
 # For students
