@@ -43,12 +43,12 @@ Further along the roadmap, we hope to offer a way to send std.in input into an e
 ### Node Modules
 Some Satyrn tutorials will come bundled with node modules, typically as a tarball or zip file that expands, including a node_modules folder and/or a package.json file.
 
-For node_modules-based distributions, you can simply execute the code in the Markdown, which will likely use "@require" commands to load the included modules. The node_modules folder **must** either be in the same directory as the tutorial or the @require statements must have the correct path to the node_modules folder, wherever it resides. "Global" node modules--those installed with a -g flag, should also be accessible to Satyrn, but because Satyrn authors can't know what is installed on student's machines, the us of global modules is discouraged.
+For node_modules-based distributions, you can simply execute the code in the Markdown, which will likely use "@require" commands to load the included modules. The node_modules folder **must** either be in the same directory as the tutorial or the @require statements must have the correct path to the node_modules folder, wherever it resides. "Global" node modules--those installed with a -g flag, should also be accessible to Satyrn, but because Satyrn authors can't know what is installed on student's machines, the use of global modules is discouraged.
 
 For package.json distributions, you will need to run "npm install" in the same directory as the markdown file. This will install a node_modules directory and the modules specified in the package.json file. At this point, your installation should be identical to one that distributed the node_modules folder directly.
 
 # For teachers and authors
-Satyn uses standard Markdown for writing and storing its tutorials, making it easy and accesible for anyone used to using Github's native formating language. Simply write your Markdown file describing how to use JavaScript for your particular topic--for example how to use a particular module, illustrating programming concepts, or demonstrating good programming techniques--and include executable JavaScript code in markdown's code blocks.
+Satyrn uses standard Markdown for writing and storing its tutorials, making it easy and accessible for anyone used to using Github's native formatting language. Simply write your Markdown file describing how to use JavaScript for your particular topic--for example how to use a particular module, illustrating programming concepts, or demonstrating good programming techniques--and include executable JavaScript code in markdown's code blocks.
 
 For example, the two code blocks in the student's section of this page were created with the following markdown:
 ```markdown
@@ -67,9 +67,9 @@ Satyrn has a built-in editor, which can be opened by toggling the "Edit Mode" se
 The edits are shown as they will be rendered in the main window, as you type. You may disable the real-time rendering by toggling the "Real-time Render" checkbox in the File menu.
 
 ## Using node modules
-To use node modules in your tutorials, you must first getting the node modules onto your student's machines, then simply use @require as you normally would for Node.js applications.
+To use node modules in your tutorials, you must first get the node modules onto your student's machines, then simply use @require as you normally would for Node.js applications.
 
-If you want students to use a vetted set of specific node modules, we recommend distibutign your node modules along with the Markdown file in a tarball or zip file. With this strategy, the node_modules folder should reside in the same directory as any Markdown files using the modules.
+If you want students to use a vetted set of specific node modules, we recommend distributing your node modules along with the Markdown file in a tarball or zip file. With this strategy, the node_modules folder should reside in the same directory as any Markdown files using the modules.
 
 For a lighter-weight distribution, you may also provide a package.json file and instruct students to run ``npm install`` before executing the code blocks in Satyrn.
 
